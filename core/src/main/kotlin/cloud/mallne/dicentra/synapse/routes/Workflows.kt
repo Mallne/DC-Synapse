@@ -76,6 +76,15 @@ fun Application.workflows() {
                 }
                 if (workflow == null) call.respond(HttpStatusCode.NotFound)
                 else call.respond(workflow)
+            }.describe {
+                summary = "Get a visible workflow"
+                operationId = "GetWorkflow"
+                responses {
+                    HttpStatusCode.OK {
+                        schema = jsonSchema<StoredWorkflow>()
+                    }
+                    HttpStatusCode.NotFound {}
+                }
             }
         }
         authenticate {
@@ -183,6 +192,15 @@ internal fun Route.workflowExecutionEndpoint(
             throw cancelled
         } catch (_: IllegalArgumentException) {
             call.respond(HttpStatusCode.NotFound)
+        }
+    }.describe {
+        summary = "Execute a workflow"
+        operationId = "ExecuteWorkflow"
+        responses {
+            HttpStatusCode.OK {
+                schema = jsonSchema<ExecutionResult>()
+            }
+            HttpStatusCode.NotFound {}
         }
     }
 }
