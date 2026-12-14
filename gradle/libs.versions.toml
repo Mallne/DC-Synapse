@@ -1,6 +1,6 @@
 [versions]
 # @pin
-agp = "9.4.1"
+agp = "9.5.3"
 # @keep
 android-compileSdk = "37"
 # @keep
@@ -82,7 +82,6 @@ flyway-pg = { module = "org.flywaydb:flyway-database-postgresql", version.ref = 
 
 opentelemetry-ktor = { module = "io.opentelemetry.instrumentation:opentelemetry-ktor-3.0", version.ref = "opentelemetry-instrumentation" }
 opentelemetry-kotlin = { module = "io.opentelemetry:opentelemetry-extension-kotlin", version.ref = "opentelemetry" }
-opentelemetry-kotlin-core = { module = "io.opentelemetry.kotlin:core", version.ref = "opentelemetry-kotlin" }
 opentelemetry-kotlin-compat = { module = "io.opentelemetry.kotlin:compat", version.ref = "opentelemetry-kotlin" }
 opentelemetry-logback = { module = "io.opentelemetry.instrumentation:opentelemetry-logback-appender-1.0", version.ref = "opentelemetry-instrumentation" }
 opentelemetry-autoconfigure = { module = "io.opentelemetry:opentelemetry-sdk-extension-autoconfigure", version.ref = "opentelemetry" }

@@ -65,7 +65,7 @@ dependencies {
     api(libs.opentelemetry.autoconfigure)
     runtimeOnly(libs.opentelemetry.exporter.otlp)
     runtimeOnly(libs.opentelemetry.api.incubator)
-    implementation(libs.opentelemetry.kotlin.core)
+    implementation(libs.opentelemetry.kotlin.compat)
     //aviator
     api(libs.dc.aviator.client.ktor)
     api(libs.dc.aviator.client.mock)
